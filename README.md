@@ -41,6 +41,7 @@
 | [agent-checkpoint-guard](https://github.com/Geist-dev/agent-checkpoint-guard) | Offline AI-agent checkpoint regression guard: detect tool-result binding swaps after saving and reloading OpenAI or Anthropic message histories. | Python |
 | [geist-dev.github.io](https://github.com/Geist-dev/geist-dev.github.io) | Личный сайт с информацией о разработчике, проектами и контактами. | HTML · CSS · JavaScript |
 | [geist-discord.github.io](https://github.com/Geist-dev/geist-discord.github.io) | Портфолио с двумя темами, живым статусом Discord и музыкой Spotify. | HTML · CSS · JavaScript · Express |
+| [pairing-lab](https://github.com/Geist-dev/pairing-lab) | Interactive offline statistics lab: keep measurements fixed, change their pairing, and explore confidence intervals and repeated-experiment coverage. | HTML |
 | [prism-relay](https://github.com/Geist-dev/prism-relay) | A six-level offline logic game: flip linked mirrors, route three beams, and solve every board at par. | HTML |
 <!-- PROJECTS:END -->
 
