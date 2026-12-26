@@ -21,6 +21,8 @@
 
 | Проект | Что делает |
 | --- | --- |
+| **Prism Relay** · [Играть](https://geist-dev.github.io/prism-relay/) · [Код](https://github.com/Geist-dev/prism-relay) | Логическая игра: направьте три луча через связанные зеркала, шесть уровней. |
+| **Agent Checkpoint Guard** · [Быстрый старт](https://github.com/Geist-dev/agent-checkpoint-guard#readme) · [Статья](https://github.com/Geist-dev/agent-checkpoint-guard/blob/v1.0.0/docs/article.md) | Выявляет перепутанные результаты инструментов после сохранения и восстановления истории AI-агента. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
