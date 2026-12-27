@@ -23,6 +23,8 @@
 | --- | --- |
 | **Prism Relay** · [Играть](https://geist-dev.github.io/prism-relay/) · [Код](https://github.com/Geist-dev/prism-relay) | Логическая игра: направьте три луча через связанные зеркала, шесть уровней. |
 | **Agent Checkpoint Guard** · [Быстрый старт](https://github.com/Geist-dev/agent-checkpoint-guard#readme) · [Статья](https://github.com/Geist-dev/agent-checkpoint-guard/blob/v1.0.0/docs/article.md) | Выявляет перепутанные результаты инструментов после сохранения и восстановления истории AI-агента. |
+| **Ink Register** · [Demo](https://geist-dev.github.io/ink-register/) · [Code](https://github.com/Geist-dev/ink-register) | Two-color print registration stress test / проверка смещения печатных слоёв. |
+| **Pairing Lab** · [Demo](https://geist-dev.github.io/pairing-lab/) · [Code](https://github.com/Geist-dev/pairing-lab) | Interactive statistics lesson / симулятор парных наблюдений. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
