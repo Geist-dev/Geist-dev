@@ -43,6 +43,7 @@
 | [geist-discord.github.io](https://github.com/Geist-dev/geist-discord.github.io) | Портфолио с двумя темами, живым статусом Discord и музыкой Spotify. | HTML · CSS · JavaScript · Express |
 | [ink-register](https://github.com/Geist-dev/ink-register) | Offline two-color print registration stress tester. Inspect every integer shift, compare ink spread, export gap proofs. | JavaScript |
 | [pairing-lab](https://github.com/Geist-dev/pairing-lab) | Interactive offline statistics lab: keep measurements fixed, change their pairing, and explore confidence intervals and repeated-experiment coverage. | HTML |
+| [penny-matrix](https://github.com/Geist-dev/penny-matrix) | Exact batch allocation in integer units: preserve each row total and bound each recipient’s cumulative rounding error. Python API and CLI. | Python |
 | [prism-relay](https://github.com/Geist-dev/prism-relay) | A six-level offline logic game: flip linked mirrors, route three beams, and solve every board at par. | HTML |
 <!-- PROJECTS:END -->
 
