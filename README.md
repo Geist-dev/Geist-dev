@@ -27,6 +27,7 @@
 | **Pairing Lab** · [Demo](https://geist-dev.github.io/pairing-lab/) · [Code](https://github.com/Geist-dev/pairing-lab) | Interactive statistics lesson / симулятор парных наблюдений. |
 | **Penny Matrix** · [Quick start](https://github.com/Geist-dev/penny-matrix#readme) · [Article](https://github.com/Geist-dev/penny-matrix/blob/v1.0.0/docs/article.md) | Exact batch rounding / распределение целых сумм без систематического перекоса. |
 | **Focus Route** · [Code](https://github.com/Geist-dev/focus-route) · [Article](https://github.com/Geist-dev/focus-route/blob/v1.0.0/docs/article.md) | Real keyboard-focus regression comparison / проверка клавиатурной навигации. |
+| **Ping Preflight** · [Demo](https://geist-dev.github.io/ping-preflight/) · [Code](https://github.com/Geist-dev/ping-preflight) | Offline notification route rehearsal / проверка маршрутов уведомлений без отправки. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
