@@ -45,6 +45,7 @@
 | [ink-register](https://github.com/Geist-dev/ink-register) | Offline two-color print registration stress tester. Inspect every integer shift, compare ink spread, export gap proofs. | JavaScript |
 | [pairing-lab](https://github.com/Geist-dev/pairing-lab) | Interactive offline statistics lab: keep measurements fixed, change their pairing, and explore confidence intervals and repeated-experiment coverage. | HTML |
 | [penny-matrix](https://github.com/Geist-dev/penny-matrix) | Exact batch allocation in integer units: preserve each row total and bound each recipient’s cumulative rounding error. Python API and CLI. | Python |
+| [ping-preflight](https://github.com/Geist-dev/ping-preflight) | Offline notification route diff and event rehearsal. Review shared targets and preview messages without sending anything. | JavaScript |
 | [prism-relay](https://github.com/Geist-dev/prism-relay) | A six-level offline logic game: flip linked mirrors, route three beams, and solve every board at par. | HTML |
 <!-- PROJECTS:END -->
 
