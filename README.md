@@ -29,11 +29,12 @@
 | **Focus Route** · [Code](https://github.com/Geist-dev/focus-route) · [Article](https://github.com/Geist-dev/focus-route/blob/v1.0.0/docs/article.md) | Real keyboard-focus regression comparison / проверка клавиатурной навигации. |
 | **Ping Preflight** · [Demo](https://geist-dev.github.io/ping-preflight/) · [Code](https://github.com/Geist-dev/ping-preflight) | Offline notification route rehearsal / проверка маршрутов уведомлений без отправки. |
 | **Backdrop Range** · [Demo](https://geist-dev.github.io/backdrop-range/) · [Code](https://github.com/Geist-dev/backdrop-range) | Multi-shot studio backdrop planning / общий отступ от фона для фотосъёмки. |
+| **Filament Fallback** · [Demo](https://geist-dev.github.io/filament-fallback/) · [Code](https://github.com/Geist-dev/filament-fallback) | Stress-test 3D-print batch spool weights / проверка запаса филамента для очереди печати. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
 
-Плагины QGIS: [шаблоны атрибутов](https://github.com/Geist-dev/AttributeTemplateFiller) · [экспорт HTML-карт](https://github.com/Geist-dev/html-web-map-exporter).
+Плагины QGIS: [шаблоны атрибутов](https://github.com/Geist-dev/AttributeTemplateFiller) ([QGIS Plugins](https://plugins.qgis.org/plugins/AttributeTemplateFiller/)) · [экспорт HTML-карт](https://github.com/Geist-dev/html-web-map-exporter) ([QGIS Plugins](https://plugins.qgis.org/plugins/HtmlMapExporter/)).
 
 <details>
 <summary>Все репозитории и их стек</summary>
