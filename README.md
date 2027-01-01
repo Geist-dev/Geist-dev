@@ -39,6 +39,7 @@
 | [AttributeTemplateFiller](https://github.com/Geist-dev/AttributeTemplateFiller) | Плагин QGIS: шаблоны атрибутов и автоматическое заполнение новых векторных объектов. | Python · PyQGIS · PyQt |
 | [html-web-map-exporter](https://github.com/Geist-dev/html-web-map-exporter) | Плагин QGIS для экспорта проектов в интерактивные HTML-карты. | Python · PyQGIS · HTML / JavaScript |
 | [agent-checkpoint-guard](https://github.com/Geist-dev/agent-checkpoint-guard) | Offline AI-agent checkpoint regression guard: detect tool-result binding swaps after saving and reloading OpenAI or Anthropic message histories. | Python |
+| [backdrop-range](https://github.com/Geist-dev/backdrop-range) | Offline photography planner: one subject mark, every shot. Solve shared backdrop clearance across a studio shot list and lens kit. | JavaScript |
 | [focus-route](https://github.com/Geist-dev/focus-route) | Real keyboard focus regression evidence for Playwright: compare two runs, find the first divergence, and generate offline HTML reports. | JavaScript |
 | [geist-dev.github.io](https://github.com/Geist-dev/geist-dev.github.io) | Личный сайт с информацией о разработчике, проектами и контактами. | HTML · CSS · JavaScript |
 | [geist-discord.github.io](https://github.com/Geist-dev/geist-discord.github.io) | Портфолио с двумя темами, живым статусом Discord и музыкой Spotify. | HTML · CSS · JavaScript · Express |
