@@ -21,11 +21,21 @@
 
 | Проект | Что делает |
 | --- | --- |
+| **Prism Relay** · [Играть](https://geist-dev.github.io/prism-relay/) · [Код](https://github.com/Geist-dev/prism-relay) | Логическая игра: направьте три луча через связанные зеркала, шесть уровней. |
+| **Agent Checkpoint Guard** · [Быстрый старт](https://github.com/Geist-dev/agent-checkpoint-guard#readme) · [Статья](https://github.com/Geist-dev/agent-checkpoint-guard/blob/v1.0.0/docs/article.md) | Выявляет перепутанные результаты инструментов после сохранения и восстановления истории AI-агента. |
+| **Ink Register** · [Demo](https://geist-dev.github.io/ink-register/) · [Code](https://github.com/Geist-dev/ink-register) | Two-color print registration stress test / проверка смещения печатных слоёв. |
+| **Pairing Lab** · [Demo](https://geist-dev.github.io/pairing-lab/) · [Code](https://github.com/Geist-dev/pairing-lab) | Interactive statistics lesson / симулятор парных наблюдений. |
+| **Penny Matrix** · [Quick start](https://github.com/Geist-dev/penny-matrix#readme) · [Article](https://github.com/Geist-dev/penny-matrix/blob/v1.0.0/docs/article.md) | Exact batch rounding / распределение целых сумм без систематического перекоса. |
+| **Focus Route** · [Code](https://github.com/Geist-dev/focus-route) · [Article](https://github.com/Geist-dev/focus-route/blob/v1.0.0/docs/article.md) | Real keyboard-focus regression comparison / проверка клавиатурной навигации. |
+| **Ping Preflight** · [Demo](https://geist-dev.github.io/ping-preflight/) · [Code](https://github.com/Geist-dev/ping-preflight) | Offline notification route rehearsal / проверка маршрутов уведомлений без отправки. |
+| **Backdrop Range** · [Demo](https://geist-dev.github.io/backdrop-range/) · [Code](https://github.com/Geist-dev/backdrop-range) | Multi-shot studio backdrop planning / общий отступ от фона для фотосъёмки. |
+| **Filament Fallback** · [Demo](https://geist-dev.github.io/filament-fallback/) · [Code](https://github.com/Geist-dev/filament-fallback) | Stress-test 3D-print batch spool weights / проверка запаса филамента для очереди печати. |
+| **Saltmarsh Circuit** · [Play](https://geist-dev.github.io/saltmarsh-circuit/) · [Code](https://github.com/Geist-dev/saltmarsh-circuit) | Twelve-tide strategy duel with local bots / пошаговая стратегия с ботами и игрой вдвоём. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
 
-Плагины QGIS: [шаблоны атрибутов](https://github.com/Geist-dev/AttributeTemplateFiller) · [экспорт HTML-карт](https://github.com/Geist-dev/html-web-map-exporter).
+Плагины QGIS: [шаблоны атрибутов](https://github.com/Geist-dev/AttributeTemplateFiller) ([QGIS Plugins](https://plugins.qgis.org/plugins/AttributeTemplateFiller/)) · [экспорт HTML-карт](https://github.com/Geist-dev/html-web-map-exporter) ([QGIS Plugins](https://plugins.qgis.org/plugins/HtmlMapExporter/)).
 
 <details>
 <summary>Все репозитории и их стек</summary>
