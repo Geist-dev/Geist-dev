@@ -30,6 +30,7 @@
 | **Ping Preflight** · [Demo](https://geist-dev.github.io/ping-preflight/) · [Code](https://github.com/Geist-dev/ping-preflight) | Offline notification route rehearsal / проверка маршрутов уведомлений без отправки. |
 | **Backdrop Range** · [Demo](https://geist-dev.github.io/backdrop-range/) · [Code](https://github.com/Geist-dev/backdrop-range) | Multi-shot studio backdrop planning / общий отступ от фона для фотосъёмки. |
 | **Filament Fallback** · [Demo](https://geist-dev.github.io/filament-fallback/) · [Code](https://github.com/Geist-dev/filament-fallback) | Stress-test 3D-print batch spool weights / проверка запаса филамента для очереди печати. |
+| **Saltmarsh Circuit** · [Play](https://geist-dev.github.io/saltmarsh-circuit/) · [Code](https://github.com/Geist-dev/saltmarsh-circuit) | Twelve-tide strategy duel with local bots / пошаговая стратегия с ботами и игрой вдвоём. |
 | [File Storage](https://github.com/Geist-dev/File-Storage) | Файловое хранилище с авторизацией, поиском, тегами и корзиной. |
 | [Close Bot](https://github.com/Geist-dev/close-discord) | Организация командных матчей и турниров в Discord. |
 | [Alias](https://github.com/Geist-dev/Alias) | Браузерная командная игра со словами, таймером и очками. |
